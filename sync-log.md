@@ -70,3 +70,4 @@ Automatically updated by the [Sync Upstream](.github/workflows/sync-upstream.yml
 | 2026-12-28 09:46:12 | yasirkula/UnityIngameDebugConsole | 2ede0c1 | Already up to date |
 | 2026-12-29 09:30:20 | yasirkula/UnityIngameDebugConsole | 2ede0c1 | Already up to date |
 | 2026-12-30 09:17:40 | yasirkula/UnityIngameDebugConsole | 2ede0c1 | Already up to date |
+| 2026-12-31 09:23:15 | yasirkula/UnityIngameDebugConsole | 95ca633 | Updated |
